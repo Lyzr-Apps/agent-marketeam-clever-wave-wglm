@@ -1,0 +1,36 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "6995d6136f5432d05193e58b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "content_type": "string",
+    "generated_copy": {
+      "headline": "string",
+      "subject_line": "string",
+      "preview_text": "string",
+      "body": "string",
+      "cta": "string",
+      "variations": ["string"]
+    },
+    "seo_analysis": {
+      "primary_keywords": ["string"],
+      "secondary_keywords": ["string"],
+      "search_intent": "string",
+      "keyword_density": "string",
+      "readability_score": "string",
+      "seo_score": "string",
+      "competitor_gaps": ["string"],
+      "recommendations": ["string"]
+    },
+    "metadata": {
+      "meta_title": "string",
+      "meta_description": "string",
+      "suggested_tags": ["string"],
+      "word_count": "string",
+      "reading_time": "string",
+      "tone_applied": "string"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "6995d5f6795c5006ef214f78",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "primary_keywords": ["string"],
+    "secondary_keywords": ["string"],
+    "search_intent": "string",
+    "competitor_gaps": ["string"],
+    "keyword_density_recommendations": "string",
+    "meta_title": "string",
+    "meta_description": "string",
+    "content_structure": ["string"],
+    "readability_score": "string",
+    "long_tail_keywords": ["string"],
+    "seo_score": "string",
+    "recommendations": ["string"]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Content Brief / Design Brief",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "marketing_coordinator",
+        "type": "Agent",
+        "label": "Marketing Coordinator (Manager)",
+        "nodeCategory": "agent",
+        "agent_id": "6995d6136f5432d05193e58b",
+        "agent_config": {
+          "name": "Marketing Coordinator",
+          "role": "Marketing Campaign Coordinator",
+          "provider": "OpenAI",
+          "model": "gpt-4.1",
+          "temperature": 0.3,
+          "top_p": 1,
+          "type": "manager",
+          "managed_agents": [
+            "6995d5f6795c5006ef214f78",
+            "6995d5f67137f607943cfe18"
+          ]
+        }
+      },
+      {
+        "id": "seo_analyst",
+        "type": "Agent",
+        "label": "SEO Analyst Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6995d5f6795c5006ef214f78",
+        "agent_config": {
+          "name": "SEO Analyst Agent",
+          "role": "SEO Research Specialist",
+          "provider": "Perplexity",
+          "model": "sonar-pro",
+          "temperature": 0.2,
+          "top_p": 1,
+          "type": "sub-agent",
+          "parent_agent": "6995d6136f5432d05193e58b"
+        }
+      },
+      {
+        "id": "content_writer",
+        "type": "Agent",
+        "label": "Content Writer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6995d5f67137f607943cfe18",
+        "agent_config": {
+          "name": "Content Writer Agent",
+          "role": "Marketing Content Writer",
+          "provider": "Anthropic",
+          "model": "claude-sonnet-4-5",
+          "temperature": 0.7,
+          "top_p": 0.95,
+          "type": "sub-agent",
+          "parent_agent": "6995d6136f5432d05193e58b"
+        }
+      },
+      {
+        "id": "graphic_designer",
+        "type": "Agent",
+        "label": "Graphic Designer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6995d61369deafab6d5ab749",
+        "agent_config": {
+          "name": "Graphic Designer Agent",
+          "role": "Marketing Graphic Designer",
+          "provider": "Google",
+          "model": "gemini-2.5-pro",
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "type": "independent",
+          "image_output_config": {
+            "model": "gemini/gemini-3-pro-image-preview"
+          }
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Final Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "marketing_coordinator" },
+      { "source": "marketing_coordinator", "target": "seo_analyst" },
+      { "source": "marketing_coordinator", "target": "content_writer" },
+      { "source": "marketing_coordinator", "target": "output_node" },
+      { "source": "input_node", "target": "graphic_designer" },
+      { "source": "graphic_designer", "target": "output_node" }
+    ]
+  }
+}

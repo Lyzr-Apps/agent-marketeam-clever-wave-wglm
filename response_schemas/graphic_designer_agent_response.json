@@ -1,0 +1,30 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "6995d61369deafab6d5ab749",
+  "description": "Creates marketing visuals - email banners, product images, ad creatives, and social graphics - based on content context and user design direction",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "design_description": "string",
+    "design_style": "string",
+    "color_palette": "string",
+    "dimensions": "string",
+    "use_case": "string"
+  },
+  "example_response": {
+    "design_description": "sample string",
+    "design_style": "sample string",
+    "color_palette": "sample string",
+    "dimensions": "sample string",
+    "use_case": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

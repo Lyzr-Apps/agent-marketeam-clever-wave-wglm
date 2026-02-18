@@ -1,0 +1,90 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "6995d6136f5432d05193e58b",
+  "description": "Orchestrates the content creation workflow - receives the content brief, routes to SEO analyst for keyword research, then to content writer for copy generation, and aggregates the final SEO-optimized output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content_type": "string",
+    "generated_copy": {
+      "headline": "string",
+      "subject_line": "string",
+      "preview_text": "string",
+      "body": "string",
+      "cta": "string",
+      "variations": [
+        "string"
+      ]
+    },
+    "seo_analysis": {
+      "primary_keywords": [
+        "string"
+      ],
+      "secondary_keywords": [
+        "string"
+      ],
+      "search_intent": "string",
+      "keyword_density": "string",
+      "readability_score": "string",
+      "seo_score": "string",
+      "competitor_gaps": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "meta_title": "string",
+      "meta_description": "string",
+      "suggested_tags": [
+        "string"
+      ],
+      "word_count": "string",
+      "reading_time": "string",
+      "tone_applied": "string"
+    }
+  },
+  "example_response": {
+    "content_type": "sample string",
+    "generated_copy": {
+      "headline": "sample string",
+      "subject_line": "sample string",
+      "preview_text": "sample string",
+      "body": "sample string",
+      "cta": "sample string",
+      "variations": [
+        "sample string"
+      ]
+    },
+    "seo_analysis": {
+      "primary_keywords": [
+        "sample string"
+      ],
+      "secondary_keywords": [
+        "sample string"
+      ],
+      "search_intent": "sample string",
+      "keyword_density": "sample string",
+      "readability_score": "sample string",
+      "seo_score": "sample string",
+      "competitor_gaps": [
+        "sample string"
+      ],
+      "recommendations": [
+        "sample string"
+      ]
+    },
+    "metadata": {
+      "meta_title": "sample string",
+      "meta_description": "sample string",
+      "suggested_tags": [
+        "sample string"
+      ],
+      "word_count": "sample string",
+      "reading_time": "sample string",
+      "tone_applied": "sample string"
+    }
+  }
+}
